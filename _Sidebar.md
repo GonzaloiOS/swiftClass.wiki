@@ -1,0 +1,1 @@
+[Home](https://github.com/GonzaloiOS/swiftClass/wiki/FirstLink)
