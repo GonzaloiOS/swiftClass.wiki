@@ -1,6 +1,5 @@
+Home
 
-[Home](https://github.com/GonzaloiOS/swiftClass/wiki/home)
-
-Escalabilidad en el Sistema
-1. [Generalidades](https://github.com/GonzaloiOS/swiftClass/wiki/Generalidades)
-2. asdasdasdad
+1. Generalidades
+2. Siga en prueba
+3. NPI
