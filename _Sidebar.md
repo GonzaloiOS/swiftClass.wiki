@@ -1,4 +1,4 @@
 [Home](Home)
 
 1. [Generalidades](Generalidades)
-2. [Navigation](Navigation)
+2. [Navegation](Navegation)
